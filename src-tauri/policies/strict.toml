@@ -1,0 +1,7 @@
+name = "严格模式"
+mode = "企业级"
+summary = "未知网络默认阻断，敏感文件不可读，高中风险命令都需要审批。"
+command_approval = "中危及以上"
+network_mode = "白名单"
+diff_review = true
+secret_readable = false

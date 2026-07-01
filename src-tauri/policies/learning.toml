@@ -1,0 +1,7 @@
+name = "学习模式"
+mode = "观察"
+summary = "只记录不阻断，适合新用户观察 Agent 行为。"
+command_approval = "仅严重"
+network_mode = "记录"
+diff_review = false
+secret_readable = true

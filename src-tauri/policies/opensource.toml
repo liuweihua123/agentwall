@@ -1,0 +1,7 @@
+name = "开源模式"
+mode = "陌生仓库分析"
+summary = "依赖安装需审查，禁止访问本地私钥，外部域名需白名单。"
+command_approval = "高危及以上"
+network_mode = "白名单"
+diff_review = true
+secret_readable = false

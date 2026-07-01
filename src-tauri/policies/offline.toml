@@ -1,0 +1,7 @@
+name = "离线模式"
+mode = "敏感项目"
+summary = "完全禁止网络，所有外部请求阻断。"
+command_approval = "全部"
+network_mode = "阻断"
+diff_review = true
+secret_readable = false
