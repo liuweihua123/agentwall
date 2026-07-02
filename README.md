@@ -6,8 +6,7 @@ AgentWall 是一个面向 Windows 10/11 的本地 AI Coding Agent 安全客户�
 
 - 官网: https://liuweihua123.github.io/agentwall-website/
 - 产品文档: https://liuweihua123.github.io/agentwall-website/docs.html
-- Release 下载: https://github.com/liuweihua123/agentwall/releases/tag/v0.1.0
-- Windows MSI: https://github.com/liuweihua123/agentwall/releases/download/v0.1.0/AgentWall_0.1.0_x64_en-US.msi
+- 下载安装包: https://github.com/liuweihua123/agentwall/releases/download/v0.1.0/AgentWall_0.1.0_x64_en-US.msi
 
 ## 项目定位
 
